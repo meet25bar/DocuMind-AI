@@ -1,0 +1,86 @@
+[
+  {
+    "id": "E04",
+    "category": "Easy",
+    "question": "What subjects are offered in Semester I of the AI&DS model curriculum?",
+    "expected_answer": "Semester I includes a 3-week compulsory Induction Program plus Physics-I (BS101), Mathematics-I (BS103), Basic Electrical Engineering (ES101), Engineering Graphics & Design (ES103), Sports and Yoga (AU101, Audit), and Design Thinking (HS104), totaling 18.5 credits.",
+    "actual_answer": "This information is not available in the uploaded document. I cannot provide a document-supported answer.",
+    "target_pages": [
+      25
+    ],
+    "retrieved_pages": [
+      3,
+      1,
+      5,
+      7,
+      127
+    ],
+    "correctness_label": "Incorrect",
+    "correctness_score": 0.0,
+    "hallucination_status": "None",
+    "failure_type": "Retrieval Failure",
+    "root_cause": "None of the gold target pages appeared in the top-5 retrieved chunks.",
+    "proposed_solution": "Add metadata-aware hierarchical chunking, query expansion, or cross-encoder reranking over top-20 candidates.",
+    "solution_tested": "Proposed for Experiment 3 (not yet tested in this run)",
+    "notes": "False refusal: relevant information exists in the document but was refused."
+  },
+  {
+    "id": "H05",
+    "category": "Hard",
+    "question": "Which semester carries the highest total credits and which carries the lowest, and how many credits are assigned to Projects and Internships (EEC) across Semesters III through VIII?",
+    "expected_answer": "Semester III has the highest load at 27.5 credits (9 courses, 31 weekly hours), while Semester VIII has the lowest at 16 credits. EEC totals 16 credits: EEC202 Independent Project (Sem III, 1.5 cr — listed in Sem IV table on PDF p.26 as 1.5 cr), EEC301 Summer Internship-I (Sem V, 1.5 cr), EEC401 Project-I (Sem VII, 3 cr), EEC403 Summer Internship-II (Sem VII, 3 cr), and EEC402 Project-II (Sem VIII, 7 cr).",
+    "actual_answer": "To answer the question, we need to identify the semesters with the highest and lowest total credits, as well as the total credits for Projects and Internships (EEC) across Semesters III through VIII.\n\n### Highest Total Credits\nFrom [SOURCE 1 | PDF Page 19], we can see that the total credits for Open Elective Courses (OE) is 15. Since the total credits for all courses are 15, the highest total credits are carried by the Open Elective Courses.\n\n### Lowest Total Credits\nFrom [SOURCE 1 | PDF Page 19], the lowest total credits are carried by the Open Elective Courses (OE), which is 15.\n\n### Total Credits for Projects and Internships (EEC) Across Semesters III through VIII\nFrom [SOURCE 2 | PDF Page 122], we have the following information for Projects and Internships (EEC):\n\n- **Course Code: EEC401** (Project I)\n  - Credits: 3\n  - Semester: VII\n- **Course Code: EEC403** (Summer Internship – II)\n  - Credits: 3\n  - Semester: VII\n\nTherefore, the total credits for Projects and Internships (EEC) across Semesters III through VIII is 3 + 3 = 6.\n\n### Summary\n- The highest total credits are carried by the Open Elective Courses, which is 15.\n- The lowest total credits are also carried by the Open Elective Courses, which is 15.\n- The total credits for Projects and Internships (EEC) across Semesters III through VIII is 6.\n\n[Page 19] [Page 122]",
+    "target_pages": [
+      19,
+      25,
+      26,
+      27
+    ],
+    "retrieved_pages": [
+      19,
+      122,
+      16,
+      21,
+      147
+    ],
+    "correctness_label": "Incorrect",
+    "correctness_score": 0.0,
+    "hallucination_status": "None",
+    "failure_type": "Retrieval + Synthesis (Partial Coverage)",
+    "root_cause": "Only 1/4 target pages were retrieved in top-5 (retrieved [19, 122, 16, 21, 147] vs target [19, 25, 26, 27]), limiting multi-page synthesis.",
+    "proposed_solution": "Increase candidate pool with reranking or multi-query decomposition for cross-semester synthesis questions.",
+    "solution_tested": "Proposed for Experiment 3 (not yet tested in this run)",
+    "notes": "Matched 2/8 key facts (25%)."
+  },
+  {
+    "id": "H02",
+    "category": "Hard",
+    "question": "Compare the mathematics sequence across Semesters I, II, and III (BS103, BS104, BS201) in terms of titles, core topics, and credits.",
+    "expected_answer": "Sem I — Mathematics-I (BS103/MT-102, 4 cr): Calculus, sequences/series, multivariable calculus, matrices. Sem II — Mathematics-II: Mathematical Foundation of Data Science (BS104, 4 cr): Complex analysis, difference equations/chaos, Laplace transforms/transfer functions, game theory (Nash equilibrium). Sem III — Mathematics-III: Probability and Statistics (BS201, 4 cr in summary tables / 3 cr in syllabus header): Probability spaces, Bayes' theorem, distributions, CLT, MLE, hypothesis testing, correlation analysis.",
+    "actual_answer": "To compare the mathematics sequence across Semesters I, II, and III, we need to identify the mathematics courses offered in these semesters and their details.\n\n### Semester I\n- **BS103: Mathematics-I**\n  - **Core Topics**: Not specified in the excerpt.\n  - **Credits**: 4\n- **BS104: Mathematics-II**\n  - **Core Topics**: Not specified in the excerpt.\n  - **Credits**: 4\n\n### Semester II\n- **BS201: Mathematics-III**\n  - **Core Topics**: Not specified in the excerpt.\n  - **Credits**: 4\n\n### Semester III\n- **HS201: Effective Technical Communication**\n  - **Core Topics**: Not specified in the excerpt.\n  - **Credits**: 3\n\n### Summary\n- **Semester I**: BS103 (Mathematics-I) and BS104 (Mathematics-II) are the mathematics courses.\n- **Semester II**: BS201 (Mathematics-III) is the mathematics course.\n- **Semester III**: HS201 (Effective Technical Communication) is the mathematics course.\n\n### Credits\n- **Semester I**: BS103 (4 credits) and BS104 (4 credits) total 8 credits.\n- **Semester II**: BS201 (4 credits).\n- **Semester III**: HS201 (3 credits).\n\n### Credits Across Semesters\n- **Semester I**: 8 credits\n- **Semester II**: 4 credits\n- **Semester III**: 3 credits\n\n### Conclusion\nThe mathematics sequence across Semesters I, II, and III varies in terms of titles and core topics. In Semester I, the focus is on Mathematics-I and Mathematics-II, which are not specified in detail. In Semester II, the focus is on Mathematics-III. In Semester III, the focus shifts to Effective Technical Communication, which is not a mathematics course. The credits decrease from Semester I to Semester III, reflecting the reduction in mathematics-related courses.",
+    "target_pages": [
+      17,
+      25,
+      39,
+      40,
+      56,
+      57,
+      76
+    ],
+    "retrieved_pages": [
+      17,
+      25,
+      16,
+      19,
+      40
+    ],
+    "correctness_label": "Incorrect",
+    "correctness_score": 0.0,
+    "hallucination_status": "None",
+    "failure_type": "Generation / Synthesis Failure",
+    "root_cause": "Relevant pages were retrieved, but the 3B model omitted key facts or compressed the answer.",
+    "proposed_solution": "Use structured bullet extraction prompt, increase max_tokens, or apply a lightweight cross-encoder + prompt template.",
+    "solution_tested": "Proposed for Experiment 3 (not yet tested in this run)",
+    "notes": "Matched 1/6 key facts (17%)."
+  }
+]

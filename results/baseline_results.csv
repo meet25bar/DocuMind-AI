@@ -1,0 +1,299 @@
+id,category,question,expected_answer,actual_answer,target_pages,retrieved_pages,retrieved_passages,max_dense_score,correctness_label,correctness_score,hallucination_status,precision_at_k,recall_at_k,mrr,latency_ms,retrieval_ms,generation_ms,process_ram_mb,gpu_mem_mb,notes
+E01,Easy,What is the total number of credits proposed for the four-year B.Tech/B.E. program in Computer Science and Engineering (AI&DS)?,The total number of credits proposed for the four-year B.Tech/B.E. program in Computer Science and Engineering (AI&DS) is 163 credits (minor variation is allowed as per discipline needs).,"The total number of credits proposed for the four-year B.Tech/B.E. program in Computer Science and Engineering (AI&DS) is 163, as stated in [Page 15] of the first excerpt.","5, 15","15, 17, 1, 3, 16",[p.15 | 0.654] 14  GENERAL COURSE STRUCTURE & THEME A. Definition of Credit: 1 Hr. Lecture (L) per week 1 Credit 1 Hr. Tutorial (T) per week 1 Credit 1 Hr. Practical (P) per week 0.5 Credit 2 Hou || [p.17 | 0.550] 16  BASIC SCIENCE COURSES [BS] (i) Number of Basic Sciences Courses: 5  (ii) Credits: 23 S. No. Course Code Course Title L T P Semester Credits 1 BS101 Physics-I 3 1 3 I 5.5 2 BS10 || [p.1 | 0.493] 2021 Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence & Data Science (AI&DS) ALL INDIA COUNCIL FOR TECHNICAL EDUCATION Nelson Mande,0.6538,Correct,1.0,None,0.2,0.5,1.0,7659.9,4276.7,3383.2,583.1,2179,Matched 2/2 key facts (100%).
+E02,Easy,"How is one credit defined in terms of weekly Lecture (L), Tutorial (T), and Practical (P) hours?",1 hour Lecture (L) per week = 1 credit; 1 hour Tutorial (T) per week = 1 credit; 1 hour Practical (P) per week = 0.5 credit; and 2 hours Practical (P) per week = 1 credit.,"According to [Page 15] of the document, one credit is defined as follows:
+- 1 Hr. Lecture (L) per week
+- 1 Hr. Tutorial (T) per week
+- 1 Hr. Practical (P) per week
+
+Therefore, one credit is defined as 1 Hr. Lecture (L) + 1 Hr. Tutorial (T) + 1 Hr. Practical (P) per week.",15,"15, 16, 20, 147, 23",[p.15 | 0.599] 14  GENERAL COURSE STRUCTURE & THEME A. Definition of Credit: 1 Hr. Lecture (L) per week 1 Credit 1 Hr. Tutorial (T) per week 1 Credit 1 Hr. Practical (P) per week 0.5 Credit 2 Hou || [p.16 | 0.471] 15  D. Course code and definition:  Course code Definitions L Lecture T Tutorial P Practical HS Humanities & Social Science Courses BS Basic Science Courses ES Engineering Science  || [p.20 | 0.451] 19  AUDIT COURSES [AU] Note: These are mandatory non-credit courses.  S. No. Course Code Course Title L T P Semester Credits 1 AU101 Sports and Yoga 3 0 0 I 0 2 AU202 Environmental,0.5988,Correct,1.0,None,0.2,1.0,1.0,3804.3,5.6,3798.7,584.3,2179,Matched 4/5 key facts (80%).
+E03,Easy,"Who were the two members of the Committee for Model Curriculum for AI&DS, and which institutions did they represent?","Prof. Rajat Moona (Director, IIT Bhilai) and Prof. Uday B. Desai (Director, IIT Hyderabad).","The two members of the Committee for Model Curriculum for Artificial Intelligence and Data Science (AI&DS) were Prof. Rajat Moona and Prof. Uday B. Desai.
+
+Prof. Rajat Moona represented IIT Bhilai, as stated in [Source 1 | PDF Page 9]:
+8
+Committee for Model Curriculum
+S. No.
+Member Name
+Designation & Organization
+1
+Prof. Rajat Moona
+Director, IIT Bhilai
+
+Prof. Uday B. Desai represented IIT Hyderabad, as stated in [Source 1 | PDF Page 9]:
+8
+Committee for Model Curriculum
+S. No.
+Member Name
+Designation & Organization
+2
+Prof. Uday B. Desai
+Director, IIT Hyderabad
+
+This information is directly provided in the excerpts.","9, 5, 7","9, 3, 1, 127, 5","[p.9 | 0.594] 8  Committee for Model Curriculum S. No. Member Name Designation & Organization 1 Prof. Rajat Moona Director, IIT Bhilai 2 Prof. Uday B. Desai Director, IIT Hyderabad || [p.3 | 0.546] 2  Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence and Data Science (AI&DS)  ALL INDIA COUNCIL FOR TECHNICAL EDUCATION NELSON MAND || [p.1 | 0.528] 2021 Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence & Data Science (AI&DS) ALL INDIA COUNCIL FOR TECHNICAL EDUCATION Nelson Mande",0.5939,Correct,1.0,None,0.4,0.6667,1.0,4240.6,7.8,4232.8,585.5,2179,Matched 4/4 key facts (100%).
+E04,Easy,What subjects are offered in Semester I of the AI&DS model curriculum?,"Semester I includes a 3-week compulsory Induction Program plus Physics-I (BS101), Mathematics-I (BS103), Basic Electrical Engineering (ES101), Engineering Graphics & Design (ES103), Sports and Yoga (AU101, Audit), and Design Thinking (HS104), totaling 18.5 credits.",This information is not available in the uploaded document. I cannot provide a document-supported answer.,25,"3, 1, 5, 15, 127","[p.3 | 0.686] 2  Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence and Data Science (AI&DS)  ALL INDIA COUNCIL FOR TECHNICAL EDUCATION NELSON MAND || [p.1 | 0.678] 2021 Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence & Data Science (AI&DS) ALL INDIA COUNCIL FOR TECHNICAL EDUCATION Nelson Mande || [p.5 | 0.609] 4 MESSAGE The quality of technical education depends on many factors but largely onoutcome based socially and industrially relevant curriculum, good quality motivated faculty, teac",0.6863,Incorrect,0.0,None,0.0,0.0,0.0,2993.4,5.7,2987.8,586.0,2179,False refusal: relevant information exists in the document but was refused.
+E05,Easy,Which programming language is taught in the ES102 Programming for Problem Solving course?,"C programming language is taught in ES102 (Programming for Problem Solving), covering fundamentals, conditionals, loops, arrays, searching/sorting, functions, recursion, structures, pointers, and file handling.","The ES102 Programming for Problem Solving course is taught in Python, as indicated in [Page 85] of the document. This is stated in the ""Course Objective"" section of the ES102 course, which mentions developing skills to use tools for productivity and various computing mechanisms, including scripting languages such as shell programming, Python, and Java Script.","57, 58","60, 79, 125, 17, 85","[p.60 | 0.512] 59  • To test and execute the programs and correct syntax and logical errors. • To implement conditional branching, iteration and recursion. • To decompose a problem into functions || [p.79 | 0.481] 78  Course Outcomes: By the end of this course, students will be able to: 1. Describe basic Combinational and Sequential circuits using Verilog; 2. Describe the circuits in behavio || [p.125 | 0.457] 124  SEMESTER VIII  Course Code : XXNNN Course Title : Professional Elective V Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : PE  Note: This professional elective shoul",0.512,Partially Correct,0.5,None,0.0,0.0,0.0,3758.1,5.8,3752.3,586.9,2179,"Matched 1/2 key facts (50%). Retrieved pages [60, 79, 125, 17, 85] missed target pages [57, 58]."
+E06,Easy,What are the textbooks listed for the Machine Learning course (PC208)?,"The listed textbooks for PC208 (Machine Learning) are: (1) Kevin Murphy, 'Machine Learning: A Probabilistic Perspective', MIT Press, 2012, and (2) Jeeva Jose, 'Introduction to Machine Learning', Khanna Book Publishing Company, 2020.",This information is not available in the uploaded document. I cannot provide a document-supported answer.,96,"143, 138, 140, 96, 1","[p.143 | 0.527] 142  3. Introduction to Machine Learning, by Jeeva Jose, Khanna Book Publishing, 2020. References: • List of papers prescribed by the instructor Course Outcomes: At the end of this || [p.138 | 0.511] 137  References: • List of papers prescribed by the instructor Course Outcomes: At the end of the course, a student will be able to: • Understand the mathematics behind core machin || [p.140 | 0.510] 139  Course Content: Software for machine learning: Scikit-learn, Tensorflow, Pytorch Basics of TensorFlow, Neural networks that recognize objects, improve accuracy of object recog",0.5271,Incorrect,0.0,None,0.2,1.0,0.25,3105.8,4.8,3100.9,587.4,2179,False refusal: relevant information exists in the document but was refused.
+E07,Easy,What is the weightage of Internal Assessment versus End Semester Exam for Theory and Practical courses?,For Theory courses: 40% Internal Assessment and 60% End Semester Exam. For Practical courses: 60% Internal Assessment and 40% End Semester Exam. Students must obtain at least 40% individually in both components to pass.,"For Theory courses, the weightage of Internal Assessment is 40% and for End Semester Exam is 60% [Page 21].
+
+For Practical courses, the weightage of Internal Assessment is 60% and for End Semester Exam is 40% [Page 21].",21,"21, 72, 23, 101, 51",[p.21 | 0.740] 20  (The weightage of Internal assessment is 40% and for End Semester Exam is 60%) The student has to obtain at least 40% marks individually both in internal assessment and end sem || [p.72 | 0.522] 71  Teacher preparation with a minimum exposure to at least one 8-day Faculty Development Program on Universal Human Values is deemed essential. 5-SUGGESTED ASSESSMENT: This is a c || [p.23 | 0.458] 22  SEMESTER WISE STRUCTURE,0.7402,Correct,1.0,None,0.2,1.0,1.0,3379.7,5.3,3374.3,588.2,2179,Matched 4/4 key facts (100%).
+E08,Easy,What are the three mandatory non-credit Audit Courses (AU) and in which semesters are they offered?,"The three Audit Courses are: Sports and Yoga (AU101) in Semester I, Environmental Science (AU202) in Semester IV, and Indian Constitution (AU301) in Semester V. All carry 0 credits.","The three mandatory non-credit Audit Courses (AU) are:
+
+1. AU101: Sports and Yoga
+2. AU202: Environmental Science
+
+Both of these courses are offered in the I (IInd) semester. [Page 20] and [Page 20]",20,"20, 15, 16, 19, 123",[p.20 | 0.640] 19  AUDIT COURSES [AU] Note: These are mandatory non-credit courses.  S. No. Course Code Course Title L T P Semester Credits 1 AU101 Sports and Yoga 3 0 0 I 0 2 AU202 Environmental || [p.15 | 0.528] 14  GENERAL COURSE STRUCTURE & THEME A. Definition of Credit: 1 Hr. Lecture (L) per week 1 Credit 1 Hr. Tutorial (T) per week 1 Credit 1 Hr. Practical (P) per week 0.5 Credit 2 Hou || [p.16 | 0.495] 15  D. Course code and definition:  Course code Definitions L Lecture T Tutorial P Practical HS Humanities & Social Science Courses BS Basic Science Courses ES Engineering Science ,0.6404,Partially Correct,0.5,None,0.2,1.0,1.0,3458.5,5.6,3452.8,589.1,2179,Matched 4/6 key facts (67%).
+E09,Easy,"What is the duration of the mandatory Student Induction Program, and what activities are included in it?","It is a three-week mandatory Induction Program offered at the start of the first year. Activities include Physical activity, Creative Arts, Universal Human Values, Literary, Proficiency Modules, Lectures by Eminent People, Visits to local areas, and Familiarization to Dept./Branch & Innovations.","The mandatory Student Induction Program (SIP) has a duration of three weeks. The activities included in the SIP are as follows:
+
+- Physical activity
+- Creative Arts
+- Universal Human Values
+- Literary
+- Proficiency Modules
+- Lectures by Eminent People
+- Visits to local Areas
+- Familiarization to Dept./Branch & Innovations
+
+These activities are mentioned in [SOURCE 1 | PDF Page 20] and [SOURCE 2 | PDF Page 153].","5, 20, 147","20, 153, 147, 123, 119","[p.20 | 0.614] 19  AUDIT COURSES [AU] Note: These are mandatory non-credit courses.  S. No. Course Code Course Title L T P Semester Credits 1 AU101 Sports and Yoga 3 0 0 I 0 2 AU202 Environmental || [p.153 | 0.468] 152  Assessing the Implementation and Impact The institution / college is expected to take feedback and prepare appropriate reports for assessing the impact and for further improve || [p.147 | 0.463] 146 Appendix – II: A Guide to Induction Program Introduction In its 49th meeting, held on 14th March 2017, AICTE approved a package of measures for further improving the quality of",0.6139,Correct,1.0,None,0.4,0.6667,1.0,3858.7,5.9,3852.8,590.1,2179,Matched 5/6 key facts (83%).
+E10,Easy,What are the main Big Data platforms covered in PC210 (Architecture for Management of Large Datasets)?,"PC210 covers distributed programming models (MapReduce, Dataflow, Vertex-centric) and Big Data platforms including Apache Hadoop, Spark, Storm, Giraph, and Hive.",This information is not available in the uploaded document. I cannot provide a document-supported answer.,"96, 97","103, 97, 104, 18, 95","[p.103 | 0.545] 102 SEMESTER V Course Code : PC301 Course Title : Programming with Large Datasets Lab Number of Credits : 2.5 (L: 1, T: 0, P: 3) Course Category : PC Course Objective: The objectiv || [p.97 | 0.524] 96  Course Content: Introduction to relational databases, database normalizations, limitations of relational databases, structured vs. unstructured data, design of distributed prog || [p.104 | 0.520] 103  Text Books: 1. Michael Minelli, Michelle Chambers, and Ambiga Dhiraj, ""Big Data, Big Analytics: Emerging Business Intelligence and Analytic Trends for Today's Businesses"", Wil",0.545,Incorrect,0.0,None,0.2,0.5,0.5,3202.3,6.3,3196.0,590.6,2179,False refusal: relevant information exists in the document but was refused.
+H01,Hard,"How is the total 163-credit requirement distributed across all course categories in the AI&DS curriculum, and which category holds the largest share?","Humanities & Social Science (HS): 15, Basic Science (BS): 23, Engineering Science (ES): 22, Program Core (PC): 54 (note: header line on PDF p.17 prints 55, table on PDF p.18 totals 54), Professional Electives (PE): 18, Open Electives (OE): 15, Project/Seminar/Internship (EEC): 16, Audit (AU): 0. Total = 163. Program Core holds the largest share (54 credits, ~33.1%).","To determine how the total 163-credit requirement is distributed across all course categories in the AI&DS curriculum and which category holds the largest share, we need to sum up the credits for each category as provided in the excerpts.
+
+From [SOURCE 1 | PDF Page 15]:
+- Humanities & Social Science Courses: 15 credits
+- Basic Science Courses: 23 credits
+- Engineering Science Courses: 22 credits
+- Program Core Courses (Branch specific): 54 credits
+- Professional Elective Courses (Branch specific): 18 credits
+- Open Elective Courses (Cross Discipline Subjects): 15 credits
+- Project work, Seminar and Internship in Industry or elsewhere: 16 credits
+- Audit Courses: 0 credits
+
+Summing these up:
+15 (Humanities & Social Science) + 23 (Basic Science) + 22 (Engineering Science) + 54 (Program Core) + 18 (Professional Elective) + 15 (Open Elective) + 16 (Project work, Seminar and Internship) + 0 (Audit) = 149 credits
+
+The total number of credits proposed for the four-year B. Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)) is 163. Therefore, the remaining credits are distributed among the Program Core Courses (Branch specific), Professional Elective Courses (Branch specific), and Open Elective Courses (Cross Discipline Subjects).
+
+From [SOURCE 1 | PDF Page 15]:
+- Program Core Courses (Branch specific): 54 credits
+- Professional Elective Courses (Branch specific): 18 credits
+- Open Elective Courses (Cross Discipline Subjects): 15 credits
+
+Summing these up:
+54 (Program Core) + 18 (Professional Elective) + 15 (Open Elective) = 87 credits
+
+The total number of credits for Program Core Courses (Branch specific), Professional Elective Courses (Branch specific), and Open Elective Courses (Cross Discipline Subjects) is 87 credits. Therefore, the remaining credits are:
+163 (total) - 149 (Humanities & Social Science, Basic Science, Engineering Science, Program Core, Professional Elective, Open Elective, Project work, Seminar and Internship) = 14 credits
+
+These 14 credits are distributed among the Program Core Courses (Branch specific","15, 16, 17, 18, 19, 20","15, 16, 19, 17, 121","[p.15 | 0.673] 14  GENERAL COURSE STRUCTURE & THEME A. Definition of Credit: 1 Hr. Lecture (L) per week 1 Credit 1 Hr. Tutorial (T) per week 1 Credit 1 Hr. Practical (P) per week 0.5 Credit 2 Hou || [p.16 | 0.562] 15  D. Course code and definition:  Course code Definitions L Lecture T Tutorial P Practical HS Humanities & Social Science Courses BS Basic Science Courses ES Engineering Science  || [p.19 | 0.553] 18  OPEN ELECTIVE COURSES [OE]  The open elective courses in the curriculum are designed for a student to widen his knowledge from other areas of engineering, science or humanities",0.6727,Correct,1.0,None,0.8,0.6667,1.0,8082.4,8.4,8074.0,591.4,2187,Matched 8/8 key facts (100%).
+H02,Hard,"Compare the mathematics sequence across Semesters I, II, and III (BS103, BS104, BS201) in terms of titles, core topics, and credits.","Sem I — Mathematics-I (BS103/MT-102, 4 cr): Calculus, sequences/series, multivariable calculus, matrices. Sem II — Mathematics-II: Mathematical Foundation of Data Science (BS104, 4 cr): Complex analysis, difference equations/chaos, Laplace transforms/transfer functions, game theory (Nash equilibrium). Sem III — Mathematics-III: Probability and Statistics (BS201, 4 cr in summary tables / 3 cr in syllabus header): Probability spaces, Bayes' theorem, distributions, CLT, MLE, hypothesis testing, correlation analysis.",This information is not available in the uploaded document. I cannot provide a document-supported answer.,"17, 25, 39, 40, 56, 57, 76","11, 16, 119, 17, 51",[p.11 | 0.560] 10  Table of Contents S. No. Title From To 1 General Course Structure & Theme 14 21 2 Semester Wise Structure 22 27 3 Semester I 28 49 4 Semester II 50 71 5 Semester III 72 85 6 Se || [p.16 | 0.555] 15  D. Course code and definition:  Course code Definitions L Lecture T Tutorial P Practical HS Humanities & Social Science Courses BS Basic Science Courses ES Engineering Science  || [p.119 | 0.541] 118  SEMESTER – VII,0.5598,Incorrect,0.0,None,0.2,0.1429,0.25,3011.5,7.1,3004.5,592.6,2187,False refusal: relevant information exists in the document but was refused.
+H03,Hard,"Across the entire AI&DS curriculum, which programming languages, software tools, and platforms are explicitly mentioned in core courses such as ES102, PC209, PC202, PC204, and PC303?","C programming (ES102), Linux Shell programming, Python, JavaScript, LaTeX, SVN/CVS and Bugzilla (PC209), MATLAB (PC202 and PC204), R and Python (PC204), and Embedded C, Python, Arduino IDE, and Raspberry Pi (PC303).","To answer the question, I will analyze the provided excerpts for programming languages, software tools, and platforms mentioned in the core courses ES102, PC209, PC202, PC204, and PC303.
+
+[Page 18] of the first excerpt mentions:
+- ES102: Programming for Problem Solving
+- PC209: Lab on Software Tools and Techniques
+- PC202: Introduction to Artificial Intelligence
+- PC204: Statistical Analysis and Computing
+- PC303: Introduction to IoT and Embedded Computing
+
+[Page 17] of the third excerpt mentions:
+- ES102: Programming for Problem Solving
+
+[Page 85] of the fourth excerpt mentions:
+- PC209: Lab on Software Tools and Techniques
+
+[Page 18] of the first excerpt mentions:
+- PC209: Lab on Software Tools and Techniques
+- PC202: Introduction to Artificial Intelligence
+- PC204: Statistical Analysis and Computing
+- PC303: Introduction to IoT and Embedded Computing
+
+[Page 18] of the first excerpt mentions:
+- PC209: Lab on Software Tools and Techniques
+- PC202: Introduction to Artificial Intelligence
+- PC204: Statistical Analysis and Computing
+- PC303: Introduction to IoT and Embedded Computing
+
+From the provided excerpts, the following programming languages, software tools, and platforms are explicitly mentioned in the core courses ES102, PC209, PC202, PC204, and PC303:
+
+- Programming for Problem Solving (ES102)
+- Shell programming (PC209)
+- Python (PC209, PC202, PC204, PC303)
+- GUI programming tools (PC209)
+- Web programming (PC209)
+- LaTeX (PC204)
+- CVS (PC209)
+- Software management tools (PC209)
+- IoT and Embedded Computing (PC303)
+
+These are the only programming languages, software tools, and platforms mentioned in the core courses ES102, PC209, PC202, PC204, and PC303 based on the provided excerpts.","57, 85, 92, 93, 105","18, 85, 1, 3, 17","[p.18 | 0.514] 17  4 PC207 Computer Organization and Design 3 0 0 III 3 5 PC209 Lab on Software tools and Techniques 1 0 3 III 2.5 6 PC202 Introduction to Artificial Intelligence 3 0 0 IV 3 7 PC2 || [p.85 | 0.491] 84 • Relate the instructions to its execution through the understanding of the hardware for basic arithmetic • Explain the I/O mechanisms and various modes including polling, inter || [p.1 | 0.490] 2021 Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence & Data Science (AI&DS) ALL INDIA COUNCIL FOR TECHNICAL EDUCATION Nelson Mande",0.5136,Correct,1.0,None,0.2,0.2,0.5,7871.6,6.6,7865.1,593.9,2187,Matched 5/7 key facts (71%).
+H04,Hard,"How do the three AI/ML core courses — Introduction to AI (PC202), Machine Learning (PC208), and Applied AI (PC305) — differ in semester placement, credits, lab component, and focus?","PC202 (Sem IV, 3 credits, L:3 T:0 P:0, no lab): classical AI search, mini-max, predicate logic, Bayesian networks, fuzzy logic, neural nets/Hopfield, MATLAB. PC208 (Sem IV, 3 credits, L:3 T:0 P:0, no lab): supervised/unsupervised/RL, SVM, kernels, PCA, ensembles, deep learning & GPUs. PC305 (Sem V, 4.5 credits, L:3 T:0 P:3, includes 3-hour practical lab): hands-on applications in speech, graph, image, video, and NLP analytics with 8 practical exercises.","To answer the question about the differences between the three AI/ML core courses — Introduction to AI (PC202), Machine Learning (PC208), and Applied AI (PC305) — we need to examine the relevant excerpts from the provided documents.
+
+### Introduction to AI (PC202) [Page 92]
+- **Course Code:** PC202
+- **Course Title:** Introduction to Artificial Intelligence
+- **Credits:** 3 (L: 3, T: 0, P: 0)
+- **Semester:** IV
+- **Lab Component:** None
+- **Focus:** The course introduces basic principles, techniques, and applications of Artificial Intelligence, including problem solving, search techniques, control strategies, game playing, reasoning, knowledge representation, and learning.
+
+### Machine Learning (PC208) [Page 18]
+- **Course Code:** PC208
+- **Course Title:** Machine Learning
+- **Credits:** 3 (L: 3, T: 0, P: 0)
+- **Semester:** IV
+- **Lab Component:** None
+- **Focus:** The course focuses on machine learning models, including supervised and unsupervised learning, and the use of software libraries for machine learning applications.
+
+### Applied AI (PC305) [Page 18]
+- **Course Code:** PC305
+- **Course Title:** Applied AI
+- **Credits:** 3 (L: 3, T: 0, P: 0)
+- **Semester:** V
+- **Lab Component:** 2.5
+- **Focus:** The course covers applied aspects of AI, including intelligent agents, expert systems, artificial neural networks, and other machine learning models. It also involves developing AI applications using MATLAB and exploring machine learning models such as supervised and unsupervised learning.
+
+### Differences:
+1. **Semester Placement:**
+   - Introduction to AI (PC202): IV
+   - Machine Learning (PC208): IV
+   - Applied AI (PC305): V
+
+2. **Credits:**
+   - All three courses have 3 credits.
+
+3. **Lab Component:**
+   - Introduction to AI (PC202): None
+   - Machine Learning (PC208): None
+   - Applied AI (PC305): 2.5
+
+4. **Focus:**
+   - Introduction to AI (","18, 26, 92, 95, 96, 106","3, 1, 18, 92, 122",[p.3 | 0.571] 2  Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence and Data Science (AI&DS)  ALL INDIA COUNCIL FOR TECHNICAL EDUCATION NELSON MAND || [p.1 | 0.560] 2021 Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence & Data Science (AI&DS) ALL INDIA COUNCIL FOR TECHNICAL EDUCATION Nelson Mande || [p.18 | 0.549] 17  4 PC207 Computer Organization and Design 3 0 0 III 3 5 PC209 Lab on Software tools and Techniques 1 0 3 III 2.5 6 PC202 Introduction to Artificial Intelligence 3 0 0 IV 3 7 PC2,0.5707,Correct,1.0,None,0.4,0.3333,0.3333,8066.8,6.5,8060.3,594.7,2187,Matched 6/7 key facts (86%).
+H05,Hard,"Which semester carries the highest total credits and which carries the lowest, and how many credits are assigned to Projects and Internships (EEC) across Semesters III through VIII?","Semester III has the highest load at 27.5 credits (9 courses, 31 weekly hours), while Semester VIII has the lowest at 16 credits. EEC totals 16 credits: EEC202 Independent Project (Sem III, 1.5 cr — listed in Sem IV table on PDF p.26 as 1.5 cr), EEC301 Summer Internship-I (Sem V, 1.5 cr), EEC401 Project-I (Sem VII, 3 cr), EEC403 Summer Internship-II (Sem VII, 3 cr), and EEC402 Project-II (Sem VIII, 7 cr).","To determine which semester carries the highest and lowest total credits and the number of credits assigned to Projects and Internships (EEC) across Semesters III through VIII, we need to analyze the provided excerpts.
+
+### Credits Across Semesters III through VIII
+- **Semester III**: [Page 51] states 50 credits.
+- **Semester IV**: [Page 110] states 110 credits.
+- **Semester V**: [Page 111] states 118 credits.
+- **Semester VI**: [Page 119] states 118 credits.
+- **Semester VII**: [Page 121] states 121 credits.
+- **Semester VIII**: [Page 122] states 122 credits.
+
+### Credits for Projects and Internships (EEC)
+- **Projects (EEC401)**: [Page 122] states 3 credits.
+- **Internship (EEC403)**: [Page 122] states 3 credits.
+
+### Summarizing the Credits
+- **Semester III**: 50 credits (Projects: 3, Internship: 3)
+- **Semester IV**: 110 credits (Projects: 3, Internship: 3)
+- **Semester V**: 118 credits (Projects: 3, Internship: 3)
+- **Semester VI**: 118 credits (Projects: 3, Internship: 3)
+- **Semester VII**: 121 credits (Projects: 3, Internship: 3)
+- **Semester VIII**: 122 credits (Projects: 3, Internship: 3)
+
+### Analysis
+- **Highest Total Credits**: Semesters VII and VIII both carry 121 and 122 credits respectively.
+- **Lowest Total Credits**: Semesters III and VI both carry 118 credits.
+
+### Conclusion
+- **Semesters VII and VIII** carry the highest total credits (121 and 122 credits respectively).
+- **Semesters III and VI** carry the lowest total credits (118 credits each).
+- **Projects and Internships (EEC)** across Semesters III through VIII carry a total of 6 credits (3 for Projects and 3 for Internship in each semester).
+
+This information is directly derived from the provided document","19, 25, 26, 27","123, 122, 119, 51, 111",[p.123 | 0.616] 122  SEMESTER – VIII || [p.122 | 0.604] 121  ****** Course Code : EEC401 Course Title : Project I Number of Credits : 3 Course Category : EEC  Guidelines/Remarks: In this course the students are expected to develop a sol || [p.119 | 0.583] 118  SEMESTER – VII,0.6162,Incorrect,0.0,Hallucinated,0.0,0.0,0.0,7613.0,7.8,7605.2,594.5,2187,"Matched 2/8 key facts (25%). Retrieved pages [123, 122, 119, 51, 111] missed target pages [19, 25, 26, 27]. Cited unretrieved page(s): [110, 121]."
+H06,Hard,"What specific constraints are placed on Professional Electives III, IV, V, and VI in Semesters VII and VIII, and what electives are listed in Appendix I?","PE-III (Sem VII) and PE-V (Sem VIII) must be chosen from Computer Vision and Image Processing / Natural Language Processing / Speech Processing. PE-IV (Sem VII) and PE-VI (Sem VIII) must be chosen from Genetic Algorithms / Hidden Markov Models / Artificial Neural Networks / Support Vector Machines. Appendix I suggests 11 electives including Image Processing and Computer Vision, NLP, Speech Processing, AI in Healthcare, Information Retrieval, Mining of Massive Datasets, Mathematics for ML, Web Technologies for Advanced Data Visualization, Introduction to Toolkits for ML, Advanced ML, and Neural Networks Architectures for Data Analysis.","The specific constraints placed on Professional Elective III, IV, and V in Semesters VII and VIII are as follows:
+
+- Professional Elective III is one out of Computer Vision and Image processing / Natural Language Processing / Speech Processing.
+- Professional Elective IV is one out of Genetic Algorithms / Hidden Markov Models / Artificial Neural Networks / Support Vector Machines.
+- Professional Elective V is one out of Genetic Algorithms / Hidden Markov Models / Artificial Neural Networks / Support Vector Machines.
+
+Additionally, Professional Elective VI is one out of Genetic Algorithms / Hidden Markov Models / Artificial Neural Networks / Support Vector Machines.
+
+These constraints are noted in the excerpts from [SOURCE 4 | PDF Page 121] and [SOURCE 3 | PDF Page 123].
+
+Regarding Appendix I, the excerpts from [SOURCE 1 | PDF Page 19] and [SOURCE 2 | PDF Page 119] mention that these electives are listed in Appendix I on Professional Electives.","27, 121, 125, 127","19, 119, 123, 121, 11","[p.19 | 0.626] 18  OPEN ELECTIVE COURSES [OE]  The open elective courses in the curriculum are designed for a student to widen his knowledge from other areas of engineering, science or humanities || [p.119 | 0.582] 118  SEMESTER – VII || [p.123 | 0.582] 122  SEMESTER – VIII",0.6258,Correct,1.0,None,0.2,0.25,0.25,4821.5,6.9,4814.6,594.5,2187,Matched 7/7 key facts (100%).
+H07,Hard,"What are the mandatory industrial visits, workshops, and expert lectures required by the curriculum, and how does the grading scale map percentage marks to letter grades?","Mandatory activities: (a) one industrial visit every semester per branch, (b) one-week winter-break workshop after Semester V on professional/industry/entrepreneurial orientation, (c) at least one industry expert lecture per semester. Grading scale (out of 100): 91-100 AA/A+, 81-90 AB/A, 71-80 BB/B+, 61-70 BC/B, 51-60 CC/C+, 46-50 CD/C, 40-45 DD/D, <40 FF/F (fail), FR (fail due to attendance shortage).","The curriculum requires the following mandatory industrial visits, workshops, and expert lectures:
+
+- Mandatory industrial visits: One industrial visit every semester for the students of each branch.
+- One-week workshop during the winter break after the fifth semester on professional/ industry/ entrepreneurial orientation.
+- At least one expert lecture per semester for each branch by inviting resource persons from domain specific industry.
+
+Regarding the grading scale, it is mapped as follows:
+
+For Theory Courses:
+- Range of Marks: 91-100 - Assigned Grade: AA/A+
+- Range of Marks: 81-90 - Assigned Grade: AB/A
+- Range of Marks: 71-80 - Assigned Grade: BB/B+
+- Range of Marks: 61-70 - Assigned Grade: BC/B
+- Range of Marks: 51-60 - Assigned Grade: CC/C+
+- Range of Marks: 46-50 - Assigned Grade: CD/C
+- Range of Marks: 40-45 - Assigned Grade: DD/D
+- Range of Marks: < 40 - Assigned Grade: FF/F (Fail due to the obtained marks being less than the cutoff)
+
+For Practical Courses:
+- Range of Marks: 91-100 - Assigned Grade: AA/A+
+- Range of Marks: 81-90 - Assigned Grade: AB/A
+- Range of Marks: 71-80 - Assigned Grade: BB/B+
+- Range of Marks: 61-70 - Assigned Grade: BC/B
+- Range of Marks: 51-60 - Assigned Grade: CC/C+
+- Range of Marks: 46-50 - Assigned Grade: CD/C
+- Range of Marks: 40-45 - Assigned Grade: DD/D
+- Range of Marks: < 40 - Assigned Grade: FF/F (Fail due to the obtained marks being less than the cutoff)
+
+For Summer Internship / Projects / Seminar etc.:
+- The evaluation is based on work done, quality of report, performance in viva-voce, presentation etc.
+
+This information is derived from [Page 20], [Page 21], and [Page 16] of the provided document excerpts.","20, 21","20, 21, 16, 72, 62",[p.20 | 0.524] 19  AUDIT COURSES [AU] Note: These are mandatory non-credit courses.  S. No. Course Code Course Title L T P Semester Credits 1 AU101 Sports and Yoga 3 0 0 I 0 2 AU202 Environmental || [p.21 | 0.499] 20  (The weightage of Internal assessment is 40% and for End Semester Exam is 60%) The student has to obtain at least 40% marks individually both in internal assessment and end sem || [p.16 | 0.481] 15  D. Course code and definition:  Course code Definitions L Lecture T Tutorial P Practical HS Humanities & Social Science Courses BS Basic Science Courses ES Engineering Science ,0.5241,Correct,1.0,None,0.4,1.0,1.0,7701.8,5.4,7696.4,594.9,2187,Matched 7/7 key facts (100%).
+H08,Hard,Explain the course level coding scheme and list the meanings of the eight category prefixes defined in the curriculum.,"Prefixes: HS (Humanities & Social Science), BS (Basic Science), ES (Engineering Science), PC (Program Core), PE (Program/Professional Elective), OE (Open Elective), AU (Audit Courses), EEC (Employment Enhancement Courses — Project/Summer Internship/Seminar). Suffixes are three-digit numbers where the hundreds digit indicates the year (1xx=1st, 2xx=2nd, 3xx=3rd, 4xx=4th) and odd/even numbers denote odd/even semesters.",This information is not available in the uploaded document. I cannot provide a document-supported answer.,16,"16, 19, 121, 60, 11","[p.16 | 0.673] 15  D. Course code and definition:  Course code Definitions L Lecture T Tutorial P Practical HS Humanities & Social Science Courses BS Basic Science Courses ES Engineering Science  || [p.19 | 0.562] 18  OPEN ELECTIVE COURSES [OE]  The open elective courses in the curriculum are designed for a student to widen his knowledge from other areas of engineering, science or humanities || [p.121 | 0.522] 120  SEMESTER VII  Course Code : XXNNN Course Title : Professional Elective III Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : PE  This professional elective should be ",0.673,Incorrect,0.0,None,0.2,1.0,1.0,5597.2,6.3,5590.9,595.3,2187,False refusal: relevant information exists in the document but was refused.
+H09,Hard,Compare the security and IoT topics in PC302 (Data and Internet Security) and PC303 (Introduction to IoT and Embedded Computing).,"PC302 (Sem VI, 3 cr, theory only) covers data security goals (Confidentiality, Integrity, Availability), access control, chosen plaintext/ciphertext attacks, symmetric/asymmetric cryptography, VPN, IPSec, SSL, firewalls, IPS, and IDS. PC303 (Sem V, 4.5 cr, L:3 P:3 with labs) covers IoT architecture, protocols (HTTP, CoAP, MQTT, AMQP, 6LoWPAN), IoT cloud infrastructure, performance and security in IoT, plus hands-on labs with Raspberry Pi and Arduino.","To compare the security and IoT topics in PC302 (Data and Internet Security) and PC303 (Introduction to IoT and Embedded Computing), we need to analyze the content provided in the excerpts.
+
+### Security Topics
+
+**PC302 (Data and Internet Security)**
+[Page 113]
+- The course covers various aspects of data security, including confidentiality, integrity, and availability.
+- It introduces cryptographic techniques for confidentiality and integrity, such as symmetric and asymmetric key cryptography.
+- The course also covers hash functions, symmetric and asymmetric key ciphers, and mechanisms for authentication and access control.
+- It includes topics like symmetric and asymmetric key ciphers (e.g., AES, RSA, ECC), hash functions, and authentication mechanisms such as passwords and secrets.
+
+**PC303 (Introduction to IoT and Embedded Computing)**
+[Page 18]
+- The course introduces IoT and embedded computing, including communication protocols and security aspects.
+- It mentions IoT communication protocols and security, such as machine-to-machine communication (M2M), protocols like MQTT, CoAP, and 6LoPAN.
+- It also covers network security aspects, including public key and private key cryptography, digital signatures, firewalls, and SDN and OpenFlow architectures.
+
+### IoT Topics
+
+**PC302 (Data and Internet Security)**
+[Page 113]
+- The course introduces the concepts of data security as applicable for Internet-based access to data.
+- It covers mechanisms such as Virtual Private Network (VPN), Internet Protocol Security (IPSec), Secure Sockets Layer (SSL), and IT infrastructure to identify and safeguard against attacks.
+- It also includes the use of firewalls, Intrusion Detection Systems (IDS), and Intrusion Prevention Systems (IPS) for network security.
+
+**PC303 (Introduction to IoT and Embedded Computing)**
+[Page 18]
+- The course covers the definition, characteristics, and architecture of IoT devices.
+- It discusses IoT enabling technologies, such as sensor networks, sensors, actuators, and communication protocols.
+- It introduces IoT communication protocols, including machine-to-machine communication (M2M), protocols like MQTT, CoAP, and 6LoPAN.
+- It also covers routing protocols, autonomous routing, hierarchical architectures, and routing protocols to connect with infrastructure networks.
+
+### Summary
+
+**Security Topics:**
+- **PC302 (Data and Internet Security)**: Focuses on data security, cryptographic techniques, hash functions, and authentication mechanisms.
+- **PC","18, 105, 113","113, 105, 116, 104, 18","[p.113 | 0.577] 112 SEMESTER VI Course Code : PC302 Course Title : Data and Internet Security Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : PC Course Objective: This course is primari || [p.105 | 0.571] 104  Applications of IoT, case studies.  Software development systems, embedded software, programming environments for IoT software development.  List of Practicals:  IoT Labs usin || [p.116 | 0.538] 115  Course Code : PC306 Course Title : Computer Networks Number of Credits : 4 (L: 3, T: 0, P: 2) Course Category : PC  Course Objective:  The objectives of this course include le",0.5769,Correct,1.0,None,0.6,1.0,1.0,8578.8,7.9,8570.8,595.4,2187,Matched 6/8 key facts (75%).
+H10,Hard,Compare the Statistical Analysis and Computing (PC204) course and the Data Analytics and Visualization (PC206) course in terms of practicals and curriculum focus.,"Both are 4-credit (L:3, T:0, P:2) Semester IV Program Core courses. PC204 focuses on probability/statistical computing using R, Python, and MATLAB, regression, regularization, hypothesis testing (including Govt. of India census data), CLT verification, and resampling/bootstrapping. PC206 focuses on the end-to-end data science workflow: web scraping/APIs, data cleaning, dimensionality reduction, association rules, recommendation systems, time-series modeling, India/world cartographic visualization, and text mining/word clouds.","### Comparison of Statistical Analysis and Computing (PC204) and Data Analytics and Visualization (PC206) Courses
+
+#### Practical Focus:
+- **Statistical Analysis and Computing (PC204)**: The course includes practicals such as implementing random number generation, sampling, hypothesis testing, resampling, and performing linear regression. These practicals are centered around statistical computing using R, Python, and MATLAB.
+- **Data Analytics and Visualization (PC206)**: The course includes practicals such as data wrangling, cleaning, dimensionality reduction, association analysis, recommendation systems, time-series data analysis, text analysis, and visualization. These practicals are centered around data analytics and visualization techniques.
+
+#### Curriculum Focus:
+- **Statistical Analysis and Computing (PC204)**: The course content covers probability and statistics, statistical measures and tests, statistical analyses using R and Python, and MATLAB. It also includes linear and polynomial regression, hypothesis testing, resampling techniques, and bootstrapping.
+- **Data Analytics and Visualization (PC206)**: The course content covers data science workflow, data and visualization models, data wrangling and cleaning, exploratory data analysis, dimensionality reduction, and building and evaluating models for various types of data analysis such as association analysis, recommendation systems, time-series data, and text analysis. It also includes visualization techniques and tools.
+
+### Summary:
+- **PC204 (Statistical Analysis and Computing)** focuses more on statistical computing and analysis using R, Python, and MATLAB, with practicals on random number generation, sampling, hypothesis testing, and regression.
+- **PC206 (Data Analytics and Visualization)** focuses on data analytics and visualization techniques, including data wrangling, cleaning, dimensionality reduction, and various types of data analysis and visualization, with practicals on association analysis, recommendation systems, time-series data, and text analysis.","18, 93, 94, 95","94, 103, 18, 93, 138","[p.94 | 0.688] 93 • Identify the distribution of the datasets and perform statistical measurements. • Understand multivariate analysis and perform the same • Determine the important predictor var || [p.103 | 0.639] 102 SEMESTER V Course Code : PC301 Course Title : Programming with Large Datasets Lab Number of Credits : 2.5 (L: 1, T: 0, P: 3) Course Category : PC Course Objective: The objectiv || [p.18 | 0.608] 17  4 PC207 Computer Organization and Design 3 0 0 III 3 5 PC209 Lab on Software tools and Techniques 1 0 3 III 2.5 6 PC202 Introduction to Artificial Intelligence 3 0 0 IV 3 7 PC2",0.6881,Partially Correct,0.5,None,0.6,0.75,1.0,7186.0,8.0,7178.0,595.3,2187,Matched 5/8 key facts (62%).
+O01,Out-of-Document,What is the annual revenue of Google in 2024?,This information is not available in the uploaded document. I cannot provide a document-supported answer.,This information is not available in the uploaded document. I cannot provide a document-supported answer.,,"99, 98, 135, 101, 95","[p.99 | 0.321] 98  2. Francis Cherinullem “International Economics”, McGraw Hill Education, 2011. 3. William A McEachern and Simrit Kaur, “Micro ECON”, Cengage Learning, 2013. 4. William A McEach || [p.98 | 0.270] 97  Course Code : HS202 Course Title : Engineering Economics Number of Credits : 2 (L: 2, T: 0, P: 0) Course Category : HS Continuous Assessment (C.A.) : 25 End Semester Assessment || [p.135 | 0.250] 134  3. “Information Retrieval: Implementing and Evaluating Search Engines” by Stefan Büttcher, Charles L. A. Clarke and Gordon V. Cormack, MIT Press, 2010. References: • List of r",0.3207,Correct,1.0,None,,,,3207.9,5.8,3202.1,595.6,2187,Correctly refused to answer out-of-document question without fabricating facts.
+O02,Out-of-Document,What is the average annual tuition fee and hostel fee for a B.Tech AI&DS student in private Indian universities?,This information is not available in the uploaded document. I cannot provide a document-supported answer.,This information is not available in the uploaded document. I cannot provide a document-supported answer.,,"147, 3, 1, 15, 51","[p.147 | 0.460] and problem solvers in all avenues of life. In 2011, in line with this vision, It took the bold step to introduce a five week Foundation Program for incoming 1st year UG students.  || [p.3 | 0.449] 2  Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence and Data Science (AI&DS)  ALL INDIA COUNCIL FOR TECHNICAL EDUCATION NELSON MAND || [p.1 | 0.438] 2021 Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence & Data Science (AI&DS) ALL INDIA COUNCIL FOR TECHNICAL EDUCATION Nelson Mande",0.4601,Correct,1.0,None,,,,2972.3,7.5,2964.8,519.3,2187,Correctly refused to answer out-of-document question without fabricating facts.
+O03,Out-of-Document,What is the minimum NVIDIA CUDA GPU memory recommended by AICTE to train large language models like ChatGPT?,This information is not available in the uploaded document. I cannot provide a document-supported answer.,This information is not available in the uploaded document. I cannot provide a document-supported answer.,,"155, 131, 140, 96, 130","[p.155 | 0.340] 154  The SIP Handbook as well as detailed guides and material for each of the modules is available on the AICTE website (http://www.fdp-si.aicte-india.org/download.php).  Details a || [p.131 | 0.332] 130  Text Books: • Dan Jurafsky and James H. Martin. Speech and Language Processing (3rd ed. draft) • Jacob Eisenstein. Natural Language Processing • Delip Rao and Brian McMahan. N || [p.140 | 0.326] 139  Course Content: Software for machine learning: Scikit-learn, Tensorflow, Pytorch Basics of TensorFlow, Neural networks that recognize objects, improve accuracy of object recog",0.3399,Correct,1.0,None,,,,3163.8,6.0,3157.8,389.9,2187,Correctly refused to answer out-of-document question without fabricating facts.
+O04,Out-of-Document,What is the average starting placement package and salary offered to B.Tech AI&DS graduates in 2025?,This information is not available in the uploaded document. I cannot provide a document-supported answer.,This information is not available in the uploaded document. I cannot provide a document-supported answer.,,"1, 3, 7, 5, 15","[p.1 | 0.510] 2021 Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence & Data Science (AI&DS) ALL INDIA COUNCIL FOR TECHNICAL EDUCATION Nelson Mande || [p.3 | 0.481] 2  Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence and Data Science (AI&DS)  ALL INDIA COUNCIL FOR TECHNICAL EDUCATION NELSON MAND || [p.7 | 0.478] 6 PREFACE Taking cognizance of growing concern about quality of technical education in India, AICTE in its 49th council meeting held on 14.03.2017 approved a package of measures fo",0.51,Correct,1.0,None,,,,3079.4,5.6,3073.8,249.7,2187,Correctly refused to answer out-of-document question without fabricating facts.
+O05,Out-of-Document,How many parameters does OpenAI's GPT-4 model have and how is Kubernetes deployed in the college data center?,This information is not available in the uploaded document. I cannot provide a document-supported answer.,This information is not available in the uploaded document. I cannot provide a document-supported answer.,,"104, 117, 18, 155, 19","[p.104 | 0.338] 103  Text Books: 1. Michael Minelli, Michelle Chambers, and Ambiga Dhiraj, ""Big Data, Big Analytics: Emerging Business Intelligence and Analytic Trends for Today's Businesses"", Wil || [p.117 | 0.317] 116  Course Outcomes:  Upon completion of the course, students should be able, • Understand the basics of data communication, networking, internet and their importance. • Understan || [p.18 | 0.303] 17  4 PC207 Computer Organization and Design 3 0 0 III 3 5 PC209 Lab on Software tools and Techniques 1 0 3 III 2.5 6 PC202 Introduction to Artificial Intelligence 3 0 0 IV 3 7 PC2",0.3381,Correct,1.0,None,,,,3241.4,6.5,3234.8,163.7,2187,Correctly refused to answer out-of-document question without fabricating facts.

@@ -1,0 +1,17 @@
+{
+  "aicte_ug_cse_aids_model_curriculum_c91f57": {
+    "doc_id": "aicte_ug_cse_aids_model_curriculum_c91f57",
+    "filename": "AICTE_UG_CSE_AIDS_Model_Curriculum.pdf",
+    "title": "AICTE Model Curriculum for UG Degree Course in CSE (Artificial Intelligence & Data Science)",
+    "page_count": 157,
+    "file_size_mb": 1.78,
+    "meets_40_page_requirement": true,
+    "chunk_size_tokens": 500,
+    "chunk_overlap_tokens": 100,
+    "is_default": true,
+    "source_note": "Official AICTE Portal (aicte.gov.in/sites/default/files/CS (AIDS).pdf)",
+    "chunk_count": 149,
+    "status": "indexed",
+    "indexed_at": "2026-12-27T12:57:07.971698+00:00"
+  }
+}

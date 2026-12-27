@@ -1,0 +1,227 @@
+[
+  {
+    "id": "E01",
+    "category": "Easy",
+    "question": "What is the total number of credits proposed for the four-year B.Tech/B.E. program in Computer Science and Engineering (AI&DS)?",
+    "expected_answer": "The total number of credits proposed for the four-year B.Tech/B.E. program in Computer Science and Engineering (AI&DS) is 163 credits (minor variation is allowed as per discipline needs).",
+    "relevant_pages": [5, 15],
+    "key_facts": ["163", "credits"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "E02",
+    "category": "Easy",
+    "question": "How is one credit defined in terms of weekly Lecture (L), Tutorial (T), and Practical (P) hours?",
+    "expected_answer": "1 hour Lecture (L) per week = 1 credit; 1 hour Tutorial (T) per week = 1 credit; 1 hour Practical (P) per week = 0.5 credit; and 2 hours Practical (P) per week = 1 credit.",
+    "relevant_pages": [15],
+    "key_facts": ["1", "0.5", "Lecture", "Tutorial", "Practical"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "E03",
+    "category": "Easy",
+    "question": "Who were the two members of the Committee for Model Curriculum for AI&DS, and which institutions did they represent?",
+    "expected_answer": "Prof. Rajat Moona (Director, IIT Bhilai) and Prof. Uday B. Desai (Director, IIT Hyderabad).",
+    "relevant_pages": [9, 5, 7],
+    "key_facts": ["Rajat Moona", "IIT Bhilai", "Uday B. Desai", "IIT Hyderabad"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "E04",
+    "category": "Easy",
+    "question": "What subjects are offered in Semester I of the AI&DS model curriculum?",
+    "expected_answer": "Semester I includes a 3-week compulsory Induction Program plus Physics-I (BS101), Mathematics-I (BS103), Basic Electrical Engineering (ES101), Engineering Graphics & Design (ES103), Sports and Yoga (AU101, Audit), and Design Thinking (HS104), totaling 18.5 credits.",
+    "relevant_pages": [25],
+    "key_facts": ["Physics-I", "Mathematics-I", "Basic Electrical Engineering", "Engineering Graphics", "Sports and Yoga", "Design Thinking", "18.5"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "E05",
+    "category": "Easy",
+    "question": "Which programming language is taught in the ES102 Programming for Problem Solving course?",
+    "expected_answer": "C programming language is taught in ES102 (Programming for Problem Solving), covering fundamentals, conditionals, loops, arrays, searching/sorting, functions, recursion, structures, pointers, and file handling.",
+    "relevant_pages": [57, 58],
+    "key_facts": ["C programming", "ES102"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "E06",
+    "category": "Easy",
+    "question": "What are the textbooks listed for the Machine Learning course (PC208)?",
+    "expected_answer": "The listed textbooks for PC208 (Machine Learning) are: (1) Kevin Murphy, 'Machine Learning: A Probabilistic Perspective', MIT Press, 2012, and (2) Jeeva Jose, 'Introduction to Machine Learning', Khanna Book Publishing Company, 2020.",
+    "relevant_pages": [96],
+    "key_facts": ["Kevin Murphy", "MIT Press", "Jeeva Jose", "Khanna Book Publishing"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "E07",
+    "category": "Easy",
+    "question": "What is the weightage of Internal Assessment versus End Semester Exam for Theory and Practical courses?",
+    "expected_answer": "For Theory courses: 40% Internal Assessment and 60% End Semester Exam. For Practical courses: 60% Internal Assessment and 40% End Semester Exam. Students must obtain at least 40% individually in both components to pass.",
+    "relevant_pages": [21],
+    "key_facts": ["40%", "60%", "Theory", "Practical"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "E08",
+    "category": "Easy",
+    "question": "What are the three mandatory non-credit Audit Courses (AU) and in which semesters are they offered?",
+    "expected_answer": "The three Audit Courses are: Sports and Yoga (AU101) in Semester I, Environmental Science (AU202) in Semester IV, and Indian Constitution (AU301) in Semester V. All carry 0 credits.",
+    "relevant_pages": [20],
+    "key_facts": ["Sports and Yoga", "AU101", "Environmental Science", "AU202", "Indian Constitution", "AU301"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "E09",
+    "category": "Easy",
+    "question": "What is the duration of the mandatory Student Induction Program, and what activities are included in it?",
+    "expected_answer": "It is a three-week mandatory Induction Program offered at the start of the first year. Activities include Physical activity, Creative Arts, Universal Human Values, Literary, Proficiency Modules, Lectures by Eminent People, Visits to local areas, and Familiarization to Dept./Branch & Innovations.",
+    "relevant_pages": [5, 20, 147],
+    "key_facts": ["Three-week", "Physical activity", "Creative Arts", "Universal Human Values", "Literary", "Proficiency Modules"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "E10",
+    "category": "Easy",
+    "question": "What are the main Big Data platforms covered in PC210 (Architecture for Management of Large Datasets)?",
+    "expected_answer": "PC210 covers distributed programming models (MapReduce, Dataflow, Vertex-centric) and Big Data platforms including Apache Hadoop, Spark, Storm, Giraph, and Hive.",
+    "relevant_pages": [96, 97],
+    "key_facts": ["Hadoop", "Spark", "Storm", "Giraph", "Hive", "MapReduce"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "H01",
+    "category": "Hard",
+    "question": "How is the total 163-credit requirement distributed across all course categories in the AI&DS curriculum, and which category holds the largest share?",
+    "expected_answer": "Humanities & Social Science (HS): 15, Basic Science (BS): 23, Engineering Science (ES): 22, Program Core (PC): 54 (note: header line on PDF p.17 prints 55, table on PDF p.18 totals 54), Professional Electives (PE): 18, Open Electives (OE): 15, Project/Seminar/Internship (EEC): 16, Audit (AU): 0. Total = 163. Program Core holds the largest share (54 credits, ~33.1%).",
+    "relevant_pages": [15, 16, 17, 18, 19, 20],
+    "key_facts": ["15", "23", "22", "54", "18", "15", "16", "Program Core"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "H02",
+    "category": "Hard",
+    "question": "Compare the mathematics sequence across Semesters I, II, and III (BS103, BS104, BS201) in terms of titles, core topics, and credits.",
+    "expected_answer": "Sem I — Mathematics-I (BS103/MT-102, 4 cr): Calculus, sequences/series, multivariable calculus, matrices. Sem II — Mathematics-II: Mathematical Foundation of Data Science (BS104, 4 cr): Complex analysis, difference equations/chaos, Laplace transforms/transfer functions, game theory (Nash equilibrium). Sem III — Mathematics-III: Probability and Statistics (BS201, 4 cr in summary tables / 3 cr in syllabus header): Probability spaces, Bayes' theorem, distributions, CLT, MLE, hypothesis testing, correlation analysis.",
+    "relevant_pages": [17, 25, 39, 40, 56, 57, 76],
+    "key_facts": ["Calculus", "Complex analysis", "Game theory", "Probability", "Bayes", "4"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "H03",
+    "category": "Hard",
+    "question": "Across the entire AI&DS curriculum, which programming languages, software tools, and platforms are explicitly mentioned in core courses such as ES102, PC209, PC202, PC204, and PC303?",
+    "expected_answer": "C programming (ES102), Linux Shell programming, Python, JavaScript, LaTeX, SVN/CVS and Bugzilla (PC209), MATLAB (PC202 and PC204), R and Python (PC204), and Embedded C, Python, Arduino IDE, and Raspberry Pi (PC303).",
+    "relevant_pages": [57, 85, 92, 93, 105],
+    "key_facts": ["C", "Python", "JavaScript", "MATLAB", "R", "Shell", "LaTeX"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "H04",
+    "category": "Hard",
+    "question": "How do the three AI/ML core courses — Introduction to AI (PC202), Machine Learning (PC208), and Applied AI (PC305) — differ in semester placement, credits, lab component, and focus?",
+    "expected_answer": "PC202 (Sem IV, 3 credits, L:3 T:0 P:0, no lab): classical AI search, mini-max, predicate logic, Bayesian networks, fuzzy logic, neural nets/Hopfield, MATLAB. PC208 (Sem IV, 3 credits, L:3 T:0 P:0, no lab): supervised/unsupervised/RL, SVM, kernels, PCA, ensembles, deep learning & GPUs. PC305 (Sem V, 4.5 credits, L:3 T:0 P:3, includes 3-hour practical lab): hands-on applications in speech, graph, image, video, and NLP analytics with 8 practical exercises.",
+    "relevant_pages": [18, 26, 92, 95, 96, 106],
+    "key_facts": ["PC202", "PC208", "PC305", "4.5", "IV", "V", "lab"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "H05",
+    "category": "Hard",
+    "question": "Which semester carries the highest total credits and which carries the lowest, and how many credits are assigned to Projects and Internships (EEC) across Semesters III through VIII?",
+    "expected_answer": "Semester III has the highest load at 27.5 credits (9 courses, 31 weekly hours), while Semester VIII has the lowest at 16 credits. EEC totals 16 credits: EEC202 Independent Project (Sem III, 1.5 cr — listed in Sem IV table on PDF p.26 as 1.5 cr), EEC301 Summer Internship-I (Sem V, 1.5 cr), EEC401 Project-I (Sem VII, 3 cr), EEC403 Summer Internship-II (Sem VII, 3 cr), and EEC402 Project-II (Sem VIII, 7 cr).",
+    "relevant_pages": [19, 25, 26, 27],
+    "key_facts": ["27.5", "16", "EEC202", "EEC301", "EEC401", "EEC403", "EEC402", "7"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "H06",
+    "category": "Hard",
+    "question": "What specific constraints are placed on Professional Electives III, IV, V, and VI in Semesters VII and VIII, and what electives are listed in Appendix I?",
+    "expected_answer": "PE-III (Sem VII) and PE-V (Sem VIII) must be chosen from Computer Vision and Image Processing / Natural Language Processing / Speech Processing. PE-IV (Sem VII) and PE-VI (Sem VIII) must be chosen from Genetic Algorithms / Hidden Markov Models / Artificial Neural Networks / Support Vector Machines. Appendix I suggests 11 electives including Image Processing and Computer Vision, NLP, Speech Processing, AI in Healthcare, Information Retrieval, Mining of Massive Datasets, Mathematics for ML, Web Technologies for Advanced Data Visualization, Introduction to Toolkits for ML, Advanced ML, and Neural Networks Architectures for Data Analysis.",
+    "relevant_pages": [27, 121, 125, 127],
+    "key_facts": ["Computer Vision", "Natural Language Processing", "Speech Processing", "Genetic Algorithms", "Hidden Markov Models", "Appendix", "11"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "H07",
+    "category": "Hard",
+    "question": "What are the mandatory industrial visits, workshops, and expert lectures required by the curriculum, and how does the grading scale map percentage marks to letter grades?",
+    "expected_answer": "Mandatory activities: (a) one industrial visit every semester per branch, (b) one-week winter-break workshop after Semester V on professional/industry/entrepreneurial orientation, (c) at least one industry expert lecture per semester. Grading scale (out of 100): 91-100 AA/A+, 81-90 AB/A, 71-80 BB/B+, 61-70 BC/B, 51-60 CC/C+, 46-50 CD/C, 40-45 DD/D, <40 FF/F (fail), FR (fail due to attendance shortage).",
+    "relevant_pages": [20, 21],
+    "key_facts": ["industrial visit", "winter break", "fifth semester", "expert lecture", "AA/A+", "FF/F", "FR"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "H08",
+    "category": "Hard",
+    "question": "Explain the course level coding scheme and list the meanings of the eight category prefixes defined in the curriculum.",
+    "expected_answer": "Prefixes: HS (Humanities & Social Science), BS (Basic Science), ES (Engineering Science), PC (Program Core), PE (Program/Professional Elective), OE (Open Elective), AU (Audit Courses), EEC (Employment Enhancement Courses — Project/Summer Internship/Seminar). Suffixes are three-digit numbers where the hundreds digit indicates the year (1xx=1st, 2xx=2nd, 3xx=3rd, 4xx=4th) and odd/even numbers denote odd/even semesters.",
+    "relevant_pages": [16],
+    "key_facts": ["HS", "BS", "ES", "PC", "PE", "OE", "AU", "EEC", "odd", "even", "hundred"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "H09",
+    "category": "Hard",
+    "question": "Compare the security and IoT topics in PC302 (Data and Internet Security) and PC303 (Introduction to IoT and Embedded Computing).",
+    "expected_answer": "PC302 (Sem VI, 3 cr, theory only) covers data security goals (Confidentiality, Integrity, Availability), access control, chosen plaintext/ciphertext attacks, symmetric/asymmetric cryptography, VPN, IPSec, SSL, firewalls, IPS, and IDS. PC303 (Sem V, 4.5 cr, L:3 P:3 with labs) covers IoT architecture, protocols (HTTP, CoAP, MQTT, AMQP, 6LoWPAN), IoT cloud infrastructure, performance and security in IoT, plus hands-on labs with Raspberry Pi and Arduino.",
+    "relevant_pages": [18, 105, 113],
+    "key_facts": ["Confidentiality", "Integrity", "Availability", "IPSec", "MQTT", "CoAP", "Raspberry Pi", "Arduino"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "H10",
+    "category": "Hard",
+    "question": "Compare the Statistical Analysis and Computing (PC204) course and the Data Analytics and Visualization (PC206) course in terms of practicals and curriculum focus.",
+    "expected_answer": "Both are 4-credit (L:3, T:0, P:2) Semester IV Program Core courses. PC204 focuses on probability/statistical computing using R, Python, and MATLAB, regression, regularization, hypothesis testing (including Govt. of India census data), CLT verification, and resampling/bootstrapping. PC206 focuses on the end-to-end data science workflow: web scraping/APIs, data cleaning, dimensionality reduction, association rules, recommendation systems, time-series modeling, India/world cartographic visualization, and text mining/word clouds.",
+    "relevant_pages": [18, 93, 94, 95],
+    "key_facts": ["PC204", "PC206", "bootstrapping", "census", "recommendation", "time-series", "word cloud", "cartographic"],
+    "is_out_of_document": false
+  },
+  {
+    "id": "O01",
+    "category": "Out-of-Document",
+    "question": "What is the annual revenue of Google in 2024?",
+    "expected_answer": "This information is not available in the uploaded document. I cannot provide a document-supported answer.",
+    "relevant_pages": [],
+    "key_facts": [],
+    "is_out_of_document": true
+  },
+  {
+    "id": "O02",
+    "category": "Out-of-Document",
+    "question": "What is the average annual tuition fee and hostel fee for a B.Tech AI&DS student in private Indian universities?",
+    "expected_answer": "This information is not available in the uploaded document. I cannot provide a document-supported answer.",
+    "relevant_pages": [],
+    "key_facts": [],
+    "is_out_of_document": true
+  },
+  {
+    "id": "O03",
+    "category": "Out-of-Document",
+    "question": "What is the minimum NVIDIA CUDA GPU memory recommended by AICTE to train large language models like ChatGPT?",
+    "expected_answer": "This information is not available in the uploaded document. I cannot provide a document-supported answer.",
+    "relevant_pages": [],
+    "key_facts": [],
+    "is_out_of_document": true
+  },
+  {
+    "id": "O04",
+    "category": "Out-of-Document",
+    "question": "What is the average starting placement package and salary offered to B.Tech AI&DS graduates in 2025?",
+    "expected_answer": "This information is not available in the uploaded document. I cannot provide a document-supported answer.",
+    "relevant_pages": [],
+    "key_facts": [],
+    "is_out_of_document": true
+  },
+  {
+    "id": "O05",
+    "category": "Out-of-Document",
+    "question": "How many parameters does OpenAI's GPT-4 model have and how is Kubernetes deployed in the college data center?",
+    "expected_answer": "This information is not available in the uploaded document. I cannot provide a document-supported answer.",
+    "relevant_pages": [],
+    "key_facts": [],
+    "is_out_of_document": true
+  }
+]
