@@ -12,7 +12,7 @@
 | **Part B — 25-Question Evaluation Sheet** | [`results/evaluation_results.xlsx`](./results/evaluation_results.xlsx) · [`baseline_results.csv`](./results/baseline_results.csv) · [`improved_results.csv`](./results/improved_results.csv) |
 | **Part B — Reports & 3 Worst Failures** | [`reports/evaluation_report.pdf`](./reports/evaluation_report.pdf) · [`reports/experiment_comparison.pdf`](./reports/experiment_comparison.pdf) · [`reports/failure_analysis.pdf`](./reports/failure_analysis.pdf) |
 | **Part C — 25 Indian Private Universities Sheet** | [`research/university_research.xlsx`](./research/university_research.xlsx) · [`research/university_research_report.md`](./research/university_research_report.md) |
-| **Part D — 3-Minute Demo & Pitch** | Script: [`demo/pitch_script.md`](./demo/pitch_script.md) · Checklist: [`demo/demo_checklist.md`](./demo/demo_checklist.md) · Video: *[Add your unlisted YouTube / Loom / Drive link here after recording]* |
+| **Part D — 3-Minute Demo & Pitch** | **[Watch Demo Video](https://youtu.be/Rw6aVfYAhbA)** · Script: [`demo/pitch_script.md`](./demo/pitch_script.md) · Checklist: [`demo/demo_checklist.md`](./demo/demo_checklist.md) |
 | **One-Page Submission Note** | [`docs/one_page_note.md`](./docs/one_page_note.md) (tools used, time spent, Week 1 plan) |
 | **System Architecture** | [`docs/architecture.md`](./docs/architecture.md) |
 

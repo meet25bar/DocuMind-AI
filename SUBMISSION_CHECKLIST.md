@@ -19,7 +19,7 @@
 - [x] **Three Worst Failures Analysis:** `results/worst_failures.json` + `reports/failure_analysis.pdf`
 - [x] **PDF Reports & Charts:** `reports/evaluation_report.pdf`, `reports/experiment_comparison.pdf`, `reports/failure_analysis.pdf`, `reports/comparison_metrics.png`, `reports/category_and_latency.png`
 - [x] **Part C — 25 Private Indian Universities:** `research/university_research.xlsx`, `research/university_research.csv`, `research/university_research_report.md`
-- [x] **Part D — 3-Minute Pitch & Demo Checklist:** `demo/pitch_script.md`, `demo/demo_checklist.md`
+- [x] **Part D — 3-Minute Pitch & Demo Video:** https://youtu.be/Rw6aVfYAhbA (`demo/pitch_script.md`, `demo/demo_checklist.md`)
 - [x] **One-Page Note (Tools, Time Spent, Week 1 Plan):** `docs/one_page_note.md`
 - [x] **Architecture & Sequence Diagrams:** `docs/architecture.md`
 - [x] **GitHub-Ready README, LICENSE, `.env.example`, `.gitignore`:** All present at repository root

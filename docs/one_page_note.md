@@ -3,6 +3,8 @@
 **Candidate:** Meet Barot  
 **Assignment:** AI & Data Science Intern — Assignment 1 (Reducate.ai / Planto.ai)  
 **Project:** DocuMind AI — Private On-Device Document Intelligence Assistant  
+**Repository:** https://github.com/meet25bar/DocuMind-AI  
+**Demo & Pitch Video:** https://youtu.be/Rw6aVfYAhbA  
 
 ---
 
