@@ -5,6 +5,7 @@
 **Project:** DocuMind AI — Private On-Device Document Intelligence Assistant  
 **Repository:** https://github.com/meet25bar/DocuMind-AI  
 **Demo & Pitch Video:** https://youtu.be/Rw6aVfYAhbA  
+**2-Minute Intro / Interview Video:** https://youtu.be/aD99rinBZe0  
 
 ---
 
